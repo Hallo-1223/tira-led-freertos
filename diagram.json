@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "author": "tira-led-freertos",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "board-st-nucleo-c031c6", "id": "nucleo", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-led-strip", "id": "tira", "top": -140, "left": -60, "attrs": { "pixels": "30" } },
+    { "type": "wokwi-pushbutton", "id": "boton", "top": 120, "left": 420, "attrs": { "color": "green" } }
+  ],
+  "connections": [
+    [ "nucleo:PA2", "$serialMonitor:RX", "", [] ],
+    [ "nucleo:PA3", "$serialMonitor:TX", "", [] ],
+    [ "nucleo:PA7", "tira:DIN", "green", [] ],
+    [ "nucleo:5V.1", "tira:VDD", "red", [] ],
+    [ "nucleo:GND.2", "tira:VSS", "black", [] ],
+    [ "nucleo:PB13", "boton:1.l", "blue", [] ],
+    [ "nucleo:GND.7", "boton:2.l", "black", [] ]
+  ],
+  "serialMonitor": { "display": "always" },
+  "dependencies": {}
+}

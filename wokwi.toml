@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = '.pio/build/wokwi_c031c6/firmware.bin'
+elf = '.pio/build/wokwi_c031c6/firmware.elf'
